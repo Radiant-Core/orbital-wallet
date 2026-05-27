@@ -190,7 +190,7 @@ export const RestoreWallet = () => {
           <Show when={isExpertImport}>
             <Input
               theme={theme}
-              placeholder="Wallet Derivation ex. m/44'/236'/0'/0/0"
+              placeholder="Wallet Derivation ex. m/44'/0'/0'/0/0 (legacy pre-v3.0.0)"
               type="text"
               value={walletDerivation ?? ''}
               onChange={(e) => setWalletDerivation(e.target.value)}
@@ -198,7 +198,7 @@ export const RestoreWallet = () => {
             />
             <Input
               theme={theme}
-              placeholder="Identity Derivation ex. m/0'/236'/0'/0/0"
+              placeholder="Identity Derivation ex. m/44'/0'/0'/1/0 (legacy pre-v3.0.0)"
               type="text"
               value={identityDerivation ?? ''}
               onChange={(e) => setIdentityDerivation(e.target.value)}
